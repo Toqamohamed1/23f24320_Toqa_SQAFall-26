@@ -54,18 +54,41 @@ Proposed improvements include:
 - Better user experience.
 - Improved system reliability.
 
+## Version 2 - Quality Improvements
+
+- Added exception handling using try-except.
+- Added date and time validation.
+- Improved code structure using functions.
+- Improved error messages.
+- Improved input validation.
+
+## Version 1 vs Version 2
+
+| Metric | Version 1 | Version 2 |
+|---|---|---|
+| Total Test Cases | 4 | 6 |
+| Passed Test Cases | 4 | 6 |
+| Failed Test Cases | 0 | 0 |
+| Pass Rate | 100% | 100% |
+| Requirement Coverage | 100% | 100% |
+| Completed Test Runs | 1 | 2 |
+
+## Overall Testing Results
+
+- Total Business Requirements: 2
+- Unique Test Cases: 6
+- Total Test Runs: 3
+- Total Test Results: 10
+- Reported Issues: 0
+
 ## Project Status
 
 - Version 1: Completed.
 - Functional Testing: Completed.
+- Version 2: Completed.
+- Quality Improvements: Implemented.
+- Regression Testing: Completed.
+- Additional Testing: Completed.
+- Testing Documentation: Updated.
 - Industry Expert Review: Pending.
 - Action Plan: Pending.
-- Version 2: Pending.
-
-## Student Information
-
-- Student Name: Toqa
-- Student ID: 23f24320
-- Institution: Middle East College
-- Module: Software Quality Assurance
-- Semester: Fall 2026
